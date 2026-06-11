@@ -1,0 +1,136 @@
+{
+  "custom": {},
+  "params": {},
+  "props": {},
+  "root": {
+    "children": [
+      {
+        "meta": {
+          "name": "ChartRangeSelector"
+        },
+        "position": {
+          "height": 135,
+          "width": 400,
+          "x": 218,
+          "y": 112
+        },
+        "props": {
+          "data": [
+            {
+              "Temperature": 52,
+              "time": 1560469431423
+            },
+            {
+              "Temperature": 18,
+              "time": 1560469432423
+            },
+            {
+              "Temperature": 26,
+              "time": 1560469433423
+            },
+            {
+              "Temperature": 63,
+              "time": 1560469434423
+            },
+            {
+              "Temperature": 65,
+              "time": 1560469435423
+            },
+            {
+              "Temperature": 12,
+              "time": 1560469436423
+            },
+            {
+              "Temperature": 61,
+              "time": 1560469437423
+            },
+            {
+              "Temperature": 60,
+              "time": 1560469438423
+            },
+            {
+              "Temperature": 58,
+              "time": 1560469439423
+            },
+            {
+              "Temperature": 1,
+              "time": 1560469440423
+            }
+          ],
+          "selectedRange": {
+            "end": {
+              "$": [
+                "ts",
+                0,
+                1781152878773
+              ],
+              "$ts": 1560469437723
+            },
+            "start": {
+              "$": [
+                "ts",
+                0,
+                1781152878773
+              ],
+              "$ts": 1560469434123
+            }
+          }
+        },
+        "type": "ia.chart.chartrangeselector"
+      },
+      {
+        "meta": {
+          "name": "Gauge"
+        },
+        "position": {
+          "height": 175,
+          "width": 300,
+          "x": 240,
+          "y": 285
+        },
+        "props": {
+          "backgroundColor": "",
+          "innerAxis": {
+            "data": "secondaryValue",
+            "maxValue": 80,
+            "percentRadius": 85,
+            "show": false,
+            "width": 1
+          },
+          "outerAxis": {
+            "data": "value",
+            "maxValue": 120,
+            "percentRadius": 100,
+            "ranges": [
+              {
+                "color": "#77B6D8",
+                "end": 80,
+                "start": 0,
+                "width": 8
+              },
+              {
+                "color": "#6E94D7",
+                "end": 105,
+                "start": 80,
+                "width": 12
+              },
+              {
+                "color": "#7A6BD5",
+                "end": 120,
+                "start": 105,
+                "width": 16
+              }
+            ],
+            "show": true,
+            "width": 1
+          }
+        },
+        "type": "ia.chart.gauge"
+      }
+    ],
+    "meta": {
+      "name": "root"
+    },
+    "type": "ia.container.coord"
+  }
+}
